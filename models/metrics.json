@@ -1,0 +1,686 @@
+{
+  "trained_at": "2026-12-19T05:21:29+00:00",
+  "reference_year": 2026,
+  "dataset": {
+    "rows_raw": 301,
+    "columns": 9,
+    "column_names": [
+      "Car_Name",
+      "Year",
+      "Selling_Price",
+      "Present_Price",
+      "Driven_kms",
+      "Fuel_Type",
+      "Selling_type",
+      "Transmission",
+      "Owner"
+    ],
+    "dtypes": {
+      "Car_Name": "str",
+      "Year": "int64",
+      "Selling_Price": "float64",
+      "Present_Price": "float64",
+      "Driven_kms": "int64",
+      "Fuel_Type": "str",
+      "Selling_type": "str",
+      "Transmission": "str",
+      "Owner": "int64"
+    },
+    "missing_values": {
+      "Car_Name": 0,
+      "Year": 0,
+      "Selling_Price": 0,
+      "Present_Price": 0,
+      "Driven_kms": 0,
+      "Fuel_Type": 0,
+      "Selling_type": 0,
+      "Transmission": 0,
+      "Owner": 0
+    },
+    "rows_dropped_missing": 0,
+    "duplicate_rows": 2,
+    "rows_dropped_invalid": 0,
+    "rows_clean": 299,
+    "train_size": 239,
+    "test_size": 60,
+    "input_features": 8,
+    "encoded_features": 95,
+    "test_fraction": 0.2,
+    "random_state": 42,
+    "cv_folds": 5
+  },
+  "ranges": {
+    "year": [
+      2003,
+      2018
+    ],
+    "present_price": [
+      0.32,
+      92.6
+    ],
+    "driven_kms": [
+      500,
+      500000
+    ],
+    "selling_price": [
+      0.1,
+      35.0
+    ]
+  },
+  "models": [
+    {
+      "name": "Linear Regression",
+      "r2": 0.8514,
+      "mae": 1.066,
+      "mse": 3.8301,
+      "rmse": 1.9571,
+      "train_r2": 0.9651,
+      "cv_r2_mean": 0.9298,
+      "cv_r2_std": 0.0204,
+      "cv_rmse_mean": 1.3177,
+      "target_transform": "raw",
+      "target_transform_label": "Selling price (lakh)",
+      "transform_cv_r2": {
+        "raw": 0.9298,
+        "log": 0.9086,
+        "retention": 0.8572
+      },
+      "best_params": {},
+      "is_best": false
+    },
+    {
+      "name": "Decision Tree",
+      "r2": 0.9546,
+      "mae": 0.579,
+      "mse": 1.1713,
+      "rmse": 1.0823,
+      "train_r2": 0.9868,
+      "cv_r2_mean": 0.9637,
+      "cv_r2_std": 0.0093,
+      "cv_rmse_mean": 0.95,
+      "target_transform": "retention",
+      "target_transform_label": "Retention ratio (selling price / showroom price)",
+      "transform_cv_r2": {
+        "raw": 0.884,
+        "log": 0.8879,
+        "retention": 0.9637
+      },
+      "best_params": {
+        "max_depth": 6,
+        "min_samples_leaf": 1
+      },
+      "is_best": false
+    },
+    {
+      "name": "Random Forest",
+      "r2": 0.9557,
+      "mae": 0.6582,
+      "mse": 1.1413,
+      "rmse": 1.0683,
+      "train_r2": 0.9951,
+      "cv_r2_mean": 0.9739,
+      "cv_r2_std": 0.0097,
+      "cv_rmse_mean": 0.7467,
+      "target_transform": "retention",
+      "target_transform_label": "Retention ratio (selling price / showroom price)",
+      "transform_cv_r2": {
+        "raw": 0.8978,
+        "log": 0.8897,
+        "retention": 0.9739
+      },
+      "best_params": {
+        "max_depth": 10,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "is_best": true
+    }
+  ],
+  "best_model": "Random Forest",
+  "selection_basis": "Highest R\u00b2 on the held-out test set (RMSE breaks ties). Hyper-parameters and target transform were tuned only with cross-validation on the training split.",
+  "test_predictions": [
+    {
+      "car": "city",
+      "year": 2016,
+      "actual": 8.99,
+      "Linear Regression": 8.8803,
+      "Decision Tree": 8.8709,
+      "Random Forest": 9.3372
+    },
+    {
+      "car": "city",
+      "year": 2016,
+      "actual": 8.35,
+      "Linear Regression": 8.1752,
+      "Decision Tree": 9.252,
+      "Random Forest": 8.3483
+    },
+    {
+      "car": "hero passion pro",
+      "year": 2016,
+      "actual": 0.45,
+      "Linear Regression": 1.0122,
+      "Decision Tree": 0.4,
+      "Random Forest": 0.4619
+    },
+    {
+      "car": "ciaz",
+      "year": 2015,
+      "actual": 7.45,
+      "Linear Regression": 6.6469,
+      "Decision Tree": 6.0462,
+      "Random Forest": 6.1568
+    },
+    {
+      "car": "corolla altis",
+      "year": 2010,
+      "actual": 5.25,
+      "Linear Regression": 10.2402,
+      "Decision Tree": 5.4561,
+      "Random Forest": 7.1886
+    },
+    {
+      "car": "brio",
+      "year": 2015,
+      "actual": 5.25,
+      "Linear Regression": 4.8331,
+      "Decision Tree": 4.4355,
+      "Random Forest": 4.6102
+    },
+    {
+      "car": "corolla altis",
+      "year": 2012,
+      "actual": 5.85,
+      "Linear Regression": 8.1405,
+      "Decision Tree": 8.5993,
+      "Random Forest": 7.4629
+    },
+    {
+      "car": "royal enfield thunder 350",
+      "year": 2016,
+      "actual": 1.15,
+      "Linear Regression": 2.6034,
+      "Decision Tree": 1.1277,
+      "Random Forest": 1.243
+    },
+    {
+      "car": "vitara brezza",
+      "year": 2018,
+      "actual": 9.25,
+      "Linear Regression": 9.1635,
+      "Decision Tree": 9.5922,
+      "Random Forest": 8.7791
+    },
+    {
+      "car": "hero honda cbz extreme",
+      "year": 2011,
+      "actual": 0.38,
+      "Linear Regression": 0.0,
+      "Decision Tree": 0.3637,
+      "Random Forest": 0.3458
+    },
+    {
+      "car": "fortuner",
+      "year": 2010,
+      "actual": 9.65,
+      "Linear Regression": 9.2146,
+      "Decision Tree": 9.5191,
+      "Random Forest": 8.4477
+    },
+    {
+      "car": "honda cb twister",
+      "year": 2010,
+      "actual": 0.16,
+      "Linear Regression": 0.0,
+      "Decision Tree": 0.2198,
+      "Random Forest": 0.2244
+    },
+    {
+      "car": "tvs wego",
+      "year": 2010,
+      "actual": 0.25,
+      "Linear Regression": 0.0,
+      "Decision Tree": 0.2241,
+      "Random Forest": 0.2525
+    },
+    {
+      "car": "tvs sport",
+      "year": 2017,
+      "actual": 0.48,
+      "Linear Regression": 2.089,
+      "Decision Tree": 0.4574,
+      "Random Forest": 0.4352
+    },
+    {
+      "car": "etios g",
+      "year": 2014,
+      "actual": 4.1,
+      "Linear Regression": 4.1889,
+      "Decision Tree": 4.1771,
+      "Random Forest": 3.8226
+    },
+    {
+      "car": "etios cross",
+      "year": 2015,
+      "actual": 4.5,
+      "Linear Regression": 4.7538,
+      "Decision Tree": 4.6653,
+      "Random Forest": 5.0338
+    },
+    {
+      "car": "bajaj pulsar 220 f",
+      "year": 2016,
+      "actual": 0.51,
+      "Linear Regression": 3.9494,
+      "Decision Tree": 0.6569,
+      "Random Forest": 0.6718
+    },
+    {
+      "car": "ktm rc200",
+      "year": 2016,
+      "actual": 1.2,
+      "Linear Regression": 1.1062,
+      "Decision Tree": 1.5783,
+      "Random Forest": 1.5502
+    },
+    {
+      "car": "fortuner",
+      "year": 2017,
+      "actual": 33.0,
+      "Linear Regression": 23.6877,
+      "Decision Tree": 32.6178,
+      "Random Forest": 32.0659
+    },
+    {
+      "car": "yamaha fz v 2.0",
+      "year": 2015,
+      "actual": 0.6,
+      "Linear Regression": 0.0192,
+      "Decision Tree": 0.5871,
+      "Random Forest": 0.5471
+    },
+    {
+      "car": "yamaha fz s v 2.0",
+      "year": 2015,
+      "actual": 0.48,
+      "Linear Regression": 0.3152,
+      "Decision Tree": 0.5871,
+      "Random Forest": 0.5567
+    },
+    {
+      "car": "hyosung gt250r",
+      "year": 2014,
+      "actual": 1.35,
+      "Linear Regression": 2.3849,
+      "Decision Tree": 2.1193,
+      "Random Forest": 1.9274
+    },
+    {
+      "car": "i20",
+      "year": 2016,
+      "actual": 5.25,
+      "Linear Regression": 6.3631,
+      "Decision Tree": 5.7135,
+      "Random Forest": 6.1246
+    },
+    {
+      "car": "wagon r",
+      "year": 2006,
+      "actual": 1.05,
+      "Linear Regression": 0.0,
+      "Decision Tree": 1.195,
+      "Random Forest": 1.1797
+    },
+    {
+      "car": "dzire",
+      "year": 2014,
+      "actual": 5.5,
+      "Linear Regression": 6.2001,
+      "Decision Tree": 4.9511,
+      "Random Forest": 5.4583
+    },
+    {
+      "car": "city",
+      "year": 2015,
+      "actual": 9.7,
+      "Linear Regression": 9.2041,
+      "Decision Tree": 9.5046,
+      "Random Forest": 9.2787
+    },
+    {
+      "car": "city",
+      "year": 2014,
+      "actual": 8.25,
+      "Linear Regression": 9.0822,
+      "Decision Tree": 8.5999,
+      "Random Forest": 9.2528
+    },
+    {
+      "car": "royal enfield classic 350",
+      "year": 2015,
+      "actual": 1.1,
+      "Linear Regression": 1.092,
+      "Decision Tree": 1.0273,
+      "Random Forest": 1.0068
+    },
+    {
+      "car": "verna",
+      "year": 2012,
+      "actual": 4.5,
+      "Linear Regression": 5.1011,
+      "Decision Tree": 4.3436,
+      "Random Forest": 4.7778
+    },
+    {
+      "car": "verna",
+      "year": 2013,
+      "actual": 4.8,
+      "Linear Regression": 5.1619,
+      "Decision Tree": 5.7742,
+      "Random Forest": 5.4495
+    },
+    {
+      "car": "wagon r",
+      "year": 2015,
+      "actual": 3.25,
+      "Linear Regression": 4.0794,
+      "Decision Tree": 3.084,
+      "Random Forest": 3.2712
+    },
+    {
+      "car": "xcent",
+      "year": 2015,
+      "actual": 4.75,
+      "Linear Regression": 4.6962,
+      "Decision Tree": 4.32,
+      "Random Forest": 4.3236
+    },
+    {
+      "car": "dzire",
+      "year": 2014,
+      "actual": 5.5,
+      "Linear Regression": 6.2145,
+      "Decision Tree": 4.9511,
+      "Random Forest": 5.3782
+    },
+    {
+      "car": "swift",
+      "year": 2011,
+      "actual": 3.0,
+      "Linear Regression": 1.5872,
+      "Decision Tree": 3.2124,
+      "Random Forest": 2.8477
+    },
+    {
+      "car": "ritz",
+      "year": 2013,
+      "actual": 2.65,
+      "Linear Regression": 2.239,
+      "Decision Tree": 3.0038,
+      "Random Forest": 2.8346
+    },
+    {
+      "car": "s cross",
+      "year": 2015,
+      "actual": 6.5,
+      "Linear Regression": 6.3405,
+      "Decision Tree": 6.5218,
+      "Random Forest": 6.1512
+    },
+    {
+      "car": "royal enfield classic 350",
+      "year": 2015,
+      "actual": 1.11,
+      "Linear Regression": 1.2491,
+      "Decision Tree": 1.1051,
+      "Random Forest": 1.0792
+    },
+    {
+      "car": "activa 3g",
+      "year": 2008,
+      "actual": 0.17,
+      "Linear Regression": 0.0,
+      "Decision Tree": 0.1535,
+      "Random Forest": 0.1482
+    },
+    {
+      "car": "mahindra mojo xt300",
+      "year": 2016,
+      "actual": 1.15,
+      "Linear Regression": 1.734,
+      "Decision Tree": 0.8482,
+      "Random Forest": 0.9828
+    },
+    {
+      "car": "corolla altis",
+      "year": 2008,
+      "actual": 4.0,
+      "Linear Regression": 9.0305,
+      "Decision Tree": 5.4442,
+      "Random Forest": 6.1207
+    },
+    {
+      "car": "corolla altis",
+      "year": 2013,
+      "actual": 5.5,
+      "Linear Regression": 6.3185,
+      "Decision Tree": 5.8767,
+      "Random Forest": 6.3924
+    },
+    {
+      "car": "innova",
+      "year": 2015,
+      "actual": 12.5,
+      "Linear Regression": 11.788,
+      "Decision Tree": 8.1552,
+      "Random Forest": 8.9844
+    },
+    {
+      "car": "bajaj pulsar rs200",
+      "year": 2016,
+      "actual": 1.05,
+      "Linear Regression": 2.1925,
+      "Decision Tree": 1.1172,
+      "Random Forest": 1.0977
+    },
+    {
+      "car": "corolla",
+      "year": 2004,
+      "actual": 1.5,
+      "Linear Regression": 0.9523,
+      "Decision Tree": 1.7712,
+      "Random Forest": 3.1922
+    },
+    {
+      "car": "yamaha fz 16",
+      "year": 2015,
+      "actual": 0.75,
+      "Linear Regression": 1.1976,
+      "Decision Tree": 0.6165,
+      "Random Forest": 0.5825
+    },
+    {
+      "car": "honda cb shine",
+      "year": 2007,
+      "actual": 0.12,
+      "Linear Regression": 0.0,
+      "Decision Tree": 0.167,
+      "Random Forest": 0.18
+    },
+    {
+      "car": "creta",
+      "year": 2016,
+      "actual": 11.25,
+      "Linear Regression": 11.6848,
+      "Decision Tree": 9.5046,
+      "Random Forest": 10.2978
+    },
+    {
+      "car": "amaze",
+      "year": 2014,
+      "actual": 4.5,
+      "Linear Regression": 3.8796,
+      "Decision Tree": 3.9314,
+      "Random Forest": 4.2136
+    },
+    {
+      "car": "i20",
+      "year": 2013,
+      "actual": 4.5,
+      "Linear Regression": 4.8459,
+      "Decision Tree": 4.171,
+      "Random Forest": 4.0211
+    },
+    {
+      "car": "hero honda passion pro",
+      "year": 2012,
+      "actual": 0.3,
+      "Linear Regression": 0.0,
+      "Decision Tree": 0.1566,
+      "Random Forest": 0.2485
+    },
+    {
+      "car": "hero extreme",
+      "year": 2014,
+      "actual": 0.55,
+      "Linear Regression": 1.1754,
+      "Decision Tree": 0.4834,
+      "Random Forest": 0.5503
+    },
+    {
+      "car": "hero glamour",
+      "year": 2013,
+      "actual": 0.25,
+      "Linear Regression": 0.0357,
+      "Decision Tree": 0.3501,
+      "Random Forest": 0.3479
+    },
+    {
+      "car": "camry",
+      "year": 2006,
+      "actual": 2.5,
+      "Linear Regression": 9.0048,
+      "Decision Tree": 3.4034,
+      "Random Forest": 6.2945
+    },
+    {
+      "car": "creta",
+      "year": 2016,
+      "actual": 12.9,
+      "Linear Regression": 12.3494,
+      "Decision Tree": 8.2401,
+      "Random Forest": 10.2204
+    },
+    {
+      "car": "city",
+      "year": 2014,
+      "actual": 6.25,
+      "Linear Regression": 8.3582,
+      "Decision Tree": 8.3542,
+      "Random Forest": 8.4246
+    },
+    {
+      "car": "etios cross",
+      "year": 2014,
+      "actual": 4.9,
+      "Linear Regression": 5.1018,
+      "Decision Tree": 5.4855,
+      "Random Forest": 5.9319
+    },
+    {
+      "car": "i20",
+      "year": 2012,
+      "actual": 3.75,
+      "Linear Regression": 3.5229,
+      "Decision Tree": 3.1375,
+      "Random Forest": 3.3723
+    },
+    {
+      "car": "swift",
+      "year": 2013,
+      "actual": 4.15,
+      "Linear Regression": 2.4732,
+      "Decision Tree": 3.6058,
+      "Random Forest": 3.481
+    },
+    {
+      "car": "elantra",
+      "year": 2015,
+      "actual": 11.75,
+      "Linear Regression": 11.0329,
+      "Decision Tree": 10.025,
+      "Random Forest": 10.0781
+    },
+    {
+      "car": "corolla altis",
+      "year": 2013,
+      "actual": 6.95,
+      "Linear Regression": 9.2386,
+      "Decision Tree": 7.05,
+      "Random Forest": 7.9942
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "Present_Price",
+      "label": "Showroom price",
+      "importance": 1.6791,
+      "std": 0.2739,
+      "share": 0.7993
+    },
+    {
+      "feature": "Year",
+      "label": "Manufacturing year",
+      "importance": 0.3393,
+      "std": 0.0833,
+      "share": 0.1615
+    },
+    {
+      "feature": "Driven_kms",
+      "label": "Kilometres driven",
+      "importance": 0.0583,
+      "std": 0.0168,
+      "share": 0.0278
+    },
+    {
+      "feature": "Car_Name",
+      "label": "Car model",
+      "importance": 0.0139,
+      "std": 0.0021,
+      "share": 0.0066
+    },
+    {
+      "feature": "Fuel_Type",
+      "label": "Fuel type",
+      "importance": 0.0087,
+      "std": 0.0043,
+      "share": 0.0041
+    },
+    {
+      "feature": "Selling_type",
+      "label": "Seller type",
+      "importance": 0.0013,
+      "std": 0.0009,
+      "share": 0.0006
+    },
+    {
+      "feature": "Owner",
+      "label": "Previous owners",
+      "importance": -0.0008,
+      "std": 0.0011,
+      "share": 0.0
+    },
+    {
+      "feature": "Transmission",
+      "label": "Transmission",
+      "importance": -0.004,
+      "std": 0.0012,
+      "share": 0.0
+    }
+  ],
+  "versions": {
+    "scikit_learn": "1.10.0",
+    "python": "3.12.10"
+  }
+}

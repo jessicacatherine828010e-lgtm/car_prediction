@@ -1,0 +1,4937 @@
+{
+  "quality": {
+    "rows_raw": 301,
+    "columns": 9,
+    "column_names": [
+      "Car_Name",
+      "Year",
+      "Selling_Price",
+      "Present_Price",
+      "Driven_kms",
+      "Fuel_Type",
+      "Selling_type",
+      "Transmission",
+      "Owner"
+    ],
+    "dtypes": {
+      "Car_Name": "str",
+      "Year": "int64",
+      "Selling_Price": "float64",
+      "Present_Price": "float64",
+      "Driven_kms": "int64",
+      "Fuel_Type": "str",
+      "Selling_type": "str",
+      "Transmission": "str",
+      "Owner": "int64"
+    },
+    "missing_values": {
+      "Car_Name": 0,
+      "Year": 0,
+      "Selling_Price": 0,
+      "Present_Price": 0,
+      "Driven_kms": 0,
+      "Fuel_Type": 0,
+      "Selling_type": 0,
+      "Transmission": 0,
+      "Owner": 0
+    },
+    "rows_dropped_missing": 0,
+    "duplicate_rows": 2,
+    "rows_dropped_invalid": 0,
+    "rows_clean": 299
+  },
+  "reference_year": 2026,
+  "summary_stats": [
+    {
+      "column": "Year",
+      "count": 299.0,
+      "mean": 2013.62,
+      "std": 2.9,
+      "min": 2003.0,
+      "25%": 2012.0,
+      "50%": 2014.0,
+      "75%": 2016.0,
+      "max": 2018.0
+    },
+    {
+      "column": "Selling_Price",
+      "count": 299.0,
+      "mean": 4.59,
+      "std": 4.98,
+      "min": 0.1,
+      "25%": 0.85,
+      "50%": 3.51,
+      "75%": 6.0,
+      "max": 35.0
+    },
+    {
+      "column": "Present_Price",
+      "count": 299.0,
+      "mean": 7.54,
+      "std": 8.57,
+      "min": 0.32,
+      "25%": 1.2,
+      "50%": 6.1,
+      "75%": 9.84,
+      "max": 92.6
+    },
+    {
+      "column": "Driven_kms",
+      "count": 299.0,
+      "mean": 36916.75,
+      "std": 39015.17,
+      "min": 500.0,
+      "25%": 15000.0,
+      "50%": 32000.0,
+      "75%": 48883.5,
+      "max": 500000.0
+    },
+    {
+      "column": "Owner",
+      "count": 299.0,
+      "mean": 0.04,
+      "std": 0.25,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 3.0
+    },
+    {
+      "column": "Car_Age",
+      "count": 299.0,
+      "mean": 12.38,
+      "std": 2.9,
+      "min": 8.0,
+      "25%": 10.0,
+      "50%": 12.0,
+      "75%": 14.0,
+      "max": 23.0
+    }
+  ],
+  "price_distribution": [
+    {
+      "range": "0-2.5",
+      "from": 0.0,
+      "to": 2.5,
+      "count": 113
+    },
+    {
+      "range": "2.5-5",
+      "from": 2.5,
+      "to": 5.0,
+      "count": 80
+    },
+    {
+      "range": "5-7.5",
+      "from": 5.0,
+      "to": 7.5,
+      "count": 55
+    },
+    {
+      "range": "7.5-10",
+      "from": 7.5,
+      "to": 10.0,
+      "count": 24
+    },
+    {
+      "range": "10-12.5",
+      "from": 10.0,
+      "to": 12.5,
+      "count": 9
+    },
+    {
+      "range": "12.5-15",
+      "from": 12.5,
+      "to": 15.0,
+      "count": 6
+    },
+    {
+      "range": "15-17.5",
+      "from": 15.0,
+      "to": 17.5,
+      "count": 2
+    },
+    {
+      "range": "17.5-20",
+      "from": 17.5,
+      "to": 20.0,
+      "count": 4
+    },
+    {
+      "range": "20-22.5",
+      "from": 20.0,
+      "to": 22.5,
+      "count": 1
+    },
+    {
+      "range": "22.5-25",
+      "from": 22.5,
+      "to": 25.0,
+      "count": 3
+    },
+    {
+      "range": "25-27.5",
+      "from": 25.0,
+      "to": 27.5,
+      "count": 0
+    },
+    {
+      "range": "27.5-30",
+      "from": 27.5,
+      "to": 30.0,
+      "count": 0
+    },
+    {
+      "range": "30-32.5",
+      "from": 30.0,
+      "to": 32.5,
+      "count": 0
+    },
+    {
+      "range": "32.5-35",
+      "from": 32.5,
+      "to": 35.0,
+      "count": 2
+    }
+  ],
+  "price_vs_present": [
+    {
+      "present": 5.59,
+      "selling": 3.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.54,
+      "selling": 4.75,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.85,
+      "selling": 7.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.15,
+      "selling": 2.85,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.87,
+      "selling": 4.6,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.83,
+      "selling": 9.25,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 8.12,
+      "selling": 6.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.61,
+      "selling": 6.5,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 8.89,
+      "selling": 8.75,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 8.92,
+      "selling": 7.45,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 3.6,
+      "selling": 2.85,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 10.38,
+      "selling": 6.85,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.94,
+      "selling": 7.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.71,
+      "selling": 6.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.21,
+      "selling": 2.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 10.79,
+      "selling": 7.75,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 10.79,
+      "selling": 7.25,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 5.09,
+      "selling": 3.25,
+      "fuel": "CNG"
+    },
+    {
+      "present": 7.98,
+      "selling": 2.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 3.95,
+      "selling": 2.85,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.71,
+      "selling": 4.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.01,
+      "selling": 4.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 3.46,
+      "selling": 2.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.41,
+      "selling": 2.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.99,
+      "selling": 3.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.87,
+      "selling": 4.15,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.49,
+      "selling": 6.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 3.95,
+      "selling": 1.95,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 10.38,
+      "selling": 7.45,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 5.98,
+      "selling": 3.1,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 4.89,
+      "selling": 2.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.49,
+      "selling": 4.95,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.95,
+      "selling": 6.0,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 8.06,
+      "selling": 5.5,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 7.74,
+      "selling": 2.95,
+      "fuel": "CNG"
+    },
+    {
+      "present": 7.2,
+      "selling": 4.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 2.28,
+      "selling": 0.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 3.76,
+      "selling": 3.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.98,
+      "selling": 2.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.87,
+      "selling": 5.85,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 3.98,
+      "selling": 2.55,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.15,
+      "selling": 1.95,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.06,
+      "selling": 5.5,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 2.69,
+      "selling": 1.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 12.04,
+      "selling": 7.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.89,
+      "selling": 2.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.15,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.71,
+      "selling": 5.8,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.29,
+      "selling": 7.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 30.61,
+      "selling": 14.9,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 30.61,
+      "selling": 23.0,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 19.77,
+      "selling": 18.0,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 30.61,
+      "selling": 16.0,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 10.21,
+      "selling": 2.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 15.04,
+      "selling": 3.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.27,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 18.54,
+      "selling": 4.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.8,
+      "selling": 4.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 35.96,
+      "selling": 19.99,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 18.61,
+      "selling": 6.95,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.7,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 35.96,
+      "selling": 18.75,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 35.96,
+      "selling": 23.5,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 36.23,
+      "selling": 33.0,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 6.95,
+      "selling": 4.75,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 23.15,
+      "selling": 19.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 20.45,
+      "selling": 9.25,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 13.74,
+      "selling": 4.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 20.91,
+      "selling": 14.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.76,
+      "selling": 3.95,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 12.48,
+      "selling": 4.5,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 18.61,
+      "selling": 7.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.71,
+      "selling": 2.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.93,
+      "selling": 4.9,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 6.8,
+      "selling": 3.95,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 14.68,
+      "selling": 5.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 12.35,
+      "selling": 1.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 22.83,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 30.61,
+      "selling": 14.5,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 14.89,
+      "selling": 14.73,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 7.85,
+      "selling": 4.75,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 25.39,
+      "selling": 23.0,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 13.46,
+      "selling": 12.5,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 13.46,
+      "selling": 3.49,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 23.73,
+      "selling": 2.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 92.6,
+      "selling": 35.0,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 13.74,
+      "selling": 5.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.05,
+      "selling": 3.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.76,
+      "selling": 4.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 18.61,
+      "selling": 3.8,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 16.09,
+      "selling": 11.25,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 13.7,
+      "selling": 3.51,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 22.78,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 18.61,
+      "selling": 5.85,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 25.39,
+      "selling": 20.75,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 18.64,
+      "selling": 17.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 18.61,
+      "selling": 7.05,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 20.45,
+      "selling": 9.65,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 1.9,
+      "selling": 1.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.82,
+      "selling": 1.7,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.78,
+      "selling": 1.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.6,
+      "selling": 1.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.47,
+      "selling": 1.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 2.37,
+      "selling": 1.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 3.45,
+      "selling": 1.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.5,
+      "selling": 1.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.5,
+      "selling": 1.2,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.47,
+      "selling": 1.2,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.78,
+      "selling": 1.2,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.5,
+      "selling": 1.15,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 2.4,
+      "selling": 1.15,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.4,
+      "selling": 1.15,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.47,
+      "selling": 1.15,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.47,
+      "selling": 1.11,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.47,
+      "selling": 1.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.9,
+      "selling": 1.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.47,
+      "selling": 1.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.9,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.26,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.5,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.17,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.47,
+      "selling": 1.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.75,
+      "selling": 0.95,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.75,
+      "selling": 0.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.95,
+      "selling": 0.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.8,
+      "selling": 0.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.87,
+      "selling": 0.8,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.84,
+      "selling": 0.78,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.87,
+      "selling": 0.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.82,
+      "selling": 0.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.95,
+      "selling": 0.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.95,
+      "selling": 0.72,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.81,
+      "selling": 0.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.74,
+      "selling": 0.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.2,
+      "selling": 0.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.787,
+      "selling": 0.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.87,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.95,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.2,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.8,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.84,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.84,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.99,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.81,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.787,
+      "selling": 0.55,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.84,
+      "selling": 0.55,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.94,
+      "selling": 0.52,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.94,
+      "selling": 0.51,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.826,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.55,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.99,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.99,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.88,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.51,
+      "selling": 0.48,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.52,
+      "selling": 0.48,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.84,
+      "selling": 0.48,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.54,
+      "selling": 0.48,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.51,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.95,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.826,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.99,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.95,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.54,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.54,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.55,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.81,
+      "selling": 0.42,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.73,
+      "selling": 0.42,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.54,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.83,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.55,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.64,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.51,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.72,
+      "selling": 0.38,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.787,
+      "selling": 0.38,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.05,
+      "selling": 0.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.57,
+      "selling": 0.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.52,
+      "selling": 0.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 1.05,
+      "selling": 0.31,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.51,
+      "selling": 0.3,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.48,
+      "selling": 0.3,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.58,
+      "selling": 0.3,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.47,
+      "selling": 0.27,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.75,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.58,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.52,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.51,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.57,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.57,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.75,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.57,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.75,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.65,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.787,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.32,
+      "selling": 0.18,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.52,
+      "selling": 0.17,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.51,
+      "selling": 0.16,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.57,
+      "selling": 0.15,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.58,
+      "selling": 0.12,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 0.75,
+      "selling": 0.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.79,
+      "selling": 3.25,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 5.7,
+      "selling": 4.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.6,
+      "selling": 2.95,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.43,
+      "selling": 2.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.7,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.13,
+      "selling": 5.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.7,
+      "selling": 5.15,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.1,
+      "selling": 7.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.7,
+      "selling": 4.85,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 4.6,
+      "selling": 3.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 14.79,
+      "selling": 11.75,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 13.6,
+      "selling": 11.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.79,
+      "selling": 2.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.7,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.4,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.43,
+      "selling": 2.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.43,
+      "selling": 3.15,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.4,
+      "selling": 6.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.4,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.43,
+      "selling": 3.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.79,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.6,
+      "selling": 6.0,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.4,
+      "selling": 8.25,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.4,
+      "selling": 5.11,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.6,
+      "selling": 2.7,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.7,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.43,
+      "selling": 2.55,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.4,
+      "selling": 4.95,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 6.79,
+      "selling": 3.1,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.4,
+      "selling": 6.15,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.4,
+      "selling": 9.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 14.79,
+      "selling": 11.45,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.7,
+      "selling": 3.9,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 5.7,
+      "selling": 5.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.4,
+      "selling": 9.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.43,
+      "selling": 3.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 11.25,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.4,
+      "selling": 4.8,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.43,
+      "selling": 2.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.4,
+      "selling": 5.35,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 7.13,
+      "selling": 4.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.13,
+      "selling": 4.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.6,
+      "selling": 6.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.4,
+      "selling": 5.95,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.4,
+      "selling": 5.2,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 6.79,
+      "selling": 3.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.4,
+      "selling": 5.95,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 4.6,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.6,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 12.9,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.9,
+      "selling": 5.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.82,
+      "selling": 5.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.9,
+      "selling": 7.2,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 9.9,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.35,
+      "selling": 3.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 10.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 8.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 8.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.0,
+      "selling": 3.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 9.15,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.97,
+      "selling": 5.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.8,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.7,
+      "selling": 6.6,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.0,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.7,
+      "selling": 6.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.0,
+      "selling": 3.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.4,
+      "selling": 8.35,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 5.8,
+      "selling": 4.8,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 10.0,
+      "selling": 6.7,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 10.0,
+      "selling": 4.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 10.0,
+      "selling": 3.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 10.0,
+      "selling": 7.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.5,
+      "selling": 2.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.8,
+      "selling": 5.3,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 10.9,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 8.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 9.7,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.4,
+      "selling": 6.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 6.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.9,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.6,
+      "selling": 2.1,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 14.0,
+      "selling": 8.25,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 11.8,
+      "selling": 8.99,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 5.9,
+      "selling": 3.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.5,
+      "selling": 7.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.9,
+      "selling": 5.65,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 7.5,
+      "selling": 5.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 8.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.6,
+      "selling": 10.11,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.4,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.1,
+      "selling": 5.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 8.4,
+      "selling": 6.4,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 9.9,
+      "selling": 3.25,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 6.8,
+      "selling": 3.75,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 13.09,
+      "selling": 8.55,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 11.6,
+      "selling": 9.5,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 5.9,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 11.0,
+      "selling": 3.35,
+      "fuel": "Petrol"
+    },
+    {
+      "present": 12.5,
+      "selling": 11.5,
+      "fuel": "Diesel"
+    },
+    {
+      "present": 5.9,
+      "selling": 5.3,
+      "fuel": "Petrol"
+    }
+  ],
+  "age_vs_price": {
+    "points": [
+      {
+        "age": 12,
+        "selling": 3.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 4.75,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 9,
+        "selling": 7.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 2.85,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 4.6,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 8,
+        "selling": 9.25,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 6.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 6.5,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 10,
+        "selling": 8.75,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 7.45,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 9,
+        "selling": 2.85,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 6.85,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 7.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 6.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 17,
+        "selling": 2.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 7.75,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 7.25,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 3.25,
+        "fuel": "CNG"
+      },
+      {
+        "age": 16,
+        "selling": 2.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 2.85,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 4.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 4.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 2.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 2.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 3.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 4.15,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 6.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 1.95,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 7.45,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 14,
+        "selling": 3.1,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 15,
+        "selling": 2.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 4.95,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 12,
+        "selling": 6.0,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 12,
+        "selling": 5.5,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 15,
+        "selling": 2.95,
+        "fuel": "CNG"
+      },
+      {
+        "age": 11,
+        "selling": 4.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 23,
+        "selling": 0.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 3.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 23,
+        "selling": 2.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 5.85,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 2.55,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 18,
+        "selling": 1.95,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 5.5,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 14,
+        "selling": 1.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 7.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 2.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 20,
+        "selling": 1.05,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 5.8,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 7.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 14.9,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 23.0,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 9,
+        "selling": 18.0,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 13,
+        "selling": 16.0,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 21,
+        "selling": 2.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 17,
+        "selling": 3.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 4.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 4.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 4.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 19.99,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 13,
+        "selling": 6.95,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 4.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 18.75,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 23.5,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 9,
+        "selling": 33.0,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 12,
+        "selling": 4.75,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 9,
+        "selling": 19.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 9.25,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 15,
+        "selling": 4.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 14.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 3.95,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 15,
+        "selling": 4.5,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 13,
+        "selling": 7.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 2.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 4.9,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 3.95,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 5.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 22,
+        "selling": 1.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 5.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 14.5,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 10,
+        "selling": 14.73,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 4.75,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 9,
+        "selling": 23.0,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 12.5,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 21,
+        "selling": 3.49,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 20,
+        "selling": 2.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 35.0,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 14,
+        "selling": 5.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 3.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 4.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 17,
+        "selling": 3.8,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 11.25,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 21,
+        "selling": 3.51,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 18,
+        "selling": 4.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 5.85,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 20.75,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 9,
+        "selling": 17.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 7.05,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 9.65,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 10,
+        "selling": 1.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 1.7,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 1.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 1.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 1.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 1.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 1.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 1.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 1.2,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 1.2,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 1.2,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 1.15,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 1.15,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 1.15,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 1.15,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 1.11,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 1.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 1.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 1.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 1.05,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 1.05,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 1.05,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 1.05,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 1.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 0.95,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 17,
+        "selling": 0.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.8,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.78,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.72,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 0.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 0.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 0.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 0.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 0.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 0.55,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.55,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 0.52,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.51,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 0.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 0.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 0.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 0.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.48,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.48,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.48,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.48,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 0.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 0.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 0.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 0.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 0.42,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 0.42,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 0.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 0.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 0.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.38,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 0.38,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 0.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 0.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 0.31,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 0.3,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 0.3,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 0.3,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 0.27,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 18,
+        "selling": 0.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 18,
+        "selling": 0.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 0.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 0.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 0.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 21,
+        "selling": 0.2,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 18,
+        "selling": 0.2,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 0.2,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 19,
+        "selling": 0.2,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 0.2,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 18,
+        "selling": 0.2,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 0.18,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 18,
+        "selling": 0.17,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 0.16,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 0.15,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 19,
+        "selling": 0.12,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 20,
+        "selling": 0.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 3.25,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 4.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 2.95,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 2.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 5.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 5.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 5.15,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 7.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 4.85,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 14,
+        "selling": 3.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 11.75,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 10,
+        "selling": 11.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 2.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 5.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 4.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 2.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 3.15,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 6.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 4.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 3.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 4.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 6.0,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 8.25,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 13,
+        "selling": 5.11,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 2.7,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 5.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 2.55,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 4.95,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 14,
+        "selling": 3.1,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 13,
+        "selling": 6.15,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 9,
+        "selling": 9.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 11.45,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 3.9,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 5.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 9.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 3.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 11.25,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 13,
+        "selling": 4.8,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 2.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 5.35,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 4.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 4.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 6.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 5.95,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 14,
+        "selling": 5.2,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 14,
+        "selling": 3.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 5.95,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 4.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 5.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 12.9,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 13,
+        "selling": 5.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 5.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 7.2,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 13,
+        "selling": 5.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 14,
+        "selling": 3.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 10.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 8.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 8.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 3.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 9.15,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 5.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 4.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 6.6,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 4.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 6.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 3.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 8.35,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 9,
+        "selling": 4.8,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 6.7,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 15,
+        "selling": 4.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 17,
+        "selling": 3.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 7.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 2.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 5.3,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 10.9,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 8.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 9.7,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 6.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 6.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 5.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 20,
+        "selling": 2.1,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 8.25,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 10,
+        "selling": 8.99,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 13,
+        "selling": 3.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 7.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 5.65,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 5.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 8.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 10.11,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 4.5,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 5.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 10,
+        "selling": 6.4,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 16,
+        "selling": 3.25,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 12,
+        "selling": 3.75,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 11,
+        "selling": 8.55,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 10,
+        "selling": 9.5,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 11,
+        "selling": 4.0,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 17,
+        "selling": 3.35,
+        "fuel": "Petrol"
+      },
+      {
+        "age": 9,
+        "selling": 11.5,
+        "fuel": "Diesel"
+      },
+      {
+        "age": 10,
+        "selling": 5.3,
+        "fuel": "Petrol"
+      }
+    ],
+    "average": [
+      {
+        "age": 8,
+        "avg_price": 9.25,
+        "count": 1.0
+      },
+      {
+        "age": 9,
+        "avg_price": 6.21,
+        "count": 35.0
+      },
+      {
+        "age": 10,
+        "avg_price": 5.16,
+        "count": 49.0
+      },
+      {
+        "age": 11,
+        "avg_price": 5.64,
+        "count": 60.0
+      },
+      {
+        "age": 12,
+        "avg_price": 4.76,
+        "count": 38.0
+      },
+      {
+        "age": 13,
+        "avg_price": 3.54,
+        "count": 33.0
+      },
+      {
+        "age": 14,
+        "avg_price": 3.84,
+        "count": 23.0
+      },
+      {
+        "age": 15,
+        "avg_price": 2.38,
+        "count": 19.0
+      },
+      {
+        "age": 16,
+        "avg_price": 5.26,
+        "count": 15.0
+      },
+      {
+        "age": 17,
+        "avg_price": 2.82,
+        "count": 6.0
+      },
+      {
+        "age": 18,
+        "avg_price": 1.0,
+        "count": 7.0
+      },
+      {
+        "age": 19,
+        "avg_price": 0.16,
+        "count": 2.0
+      },
+      {
+        "age": 20,
+        "avg_price": 1.44,
+        "count": 4.0
+      },
+      {
+        "age": 21,
+        "avg_price": 2.49,
+        "count": 4.0
+      },
+      {
+        "age": 22,
+        "avg_price": 1.5,
+        "count": 1.0
+      },
+      {
+        "age": 23,
+        "avg_price": 1.3,
+        "count": 2.0
+      }
+    ]
+  },
+  "kms_vs_price": [
+    {
+      "kms": 27000,
+      "selling": 3.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 43000,
+      "selling": 4.75,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 6900,
+      "selling": 7.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 5200,
+      "selling": 2.85,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 42450,
+      "selling": 4.6,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 2071,
+      "selling": 9.25,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 18796,
+      "selling": 6.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 33429,
+      "selling": 6.5,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 20273,
+      "selling": 8.75,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 42367,
+      "selling": 7.45,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 2135,
+      "selling": 2.85,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 51000,
+      "selling": 6.85,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 15000,
+      "selling": 7.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 26000,
+      "selling": 6.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 77427,
+      "selling": 2.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 43000,
+      "selling": 7.75,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 41678,
+      "selling": 7.25,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 35500,
+      "selling": 3.25,
+      "fuel": "CNG"
+    },
+    {
+      "kms": 41442,
+      "selling": 2.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 25000,
+      "selling": 2.85,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 2400,
+      "selling": 4.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 50000,
+      "selling": 4.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 45280,
+      "selling": 2.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 56879,
+      "selling": 2.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 20000,
+      "selling": 3.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 55138,
+      "selling": 4.15,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 16200,
+      "selling": 6.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 44542,
+      "selling": 1.95,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 45000,
+      "selling": 7.45,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 51439,
+      "selling": 3.1,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 54200,
+      "selling": 2.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 39000,
+      "selling": 4.95,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 45000,
+      "selling": 6.0,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 45000,
+      "selling": 5.5,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 49998,
+      "selling": 2.95,
+      "fuel": "CNG"
+    },
+    {
+      "kms": 48767,
+      "selling": 4.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 127000,
+      "selling": 0.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 10079,
+      "selling": 3.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 62000,
+      "selling": 2.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 24524,
+      "selling": 5.85,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 46706,
+      "selling": 2.55,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 58000,
+      "selling": 1.95,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 45780,
+      "selling": 5.5,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 50000,
+      "selling": 1.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 15000,
+      "selling": 7.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 64532,
+      "selling": 2.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 65000,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 25870,
+      "selling": 5.8,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 37000,
+      "selling": 7.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 104707,
+      "selling": 14.9,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 40000,
+      "selling": 23.0,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 15000,
+      "selling": 18.0,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 135000,
+      "selling": 16.0,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 90000,
+      "selling": 2.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 70000,
+      "selling": 3.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 40534,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 50000,
+      "selling": 4.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 39485,
+      "selling": 4.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 41000,
+      "selling": 19.99,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 40001,
+      "selling": 6.95,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 40588,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 78000,
+      "selling": 18.75,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 47000,
+      "selling": 23.5,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 6000,
+      "selling": 33.0,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 45000,
+      "selling": 4.75,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 11000,
+      "selling": 19.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 59000,
+      "selling": 9.25,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 88000,
+      "selling": 4.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 12000,
+      "selling": 14.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 71000,
+      "selling": 3.95,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 45000,
+      "selling": 4.5,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 56001,
+      "selling": 7.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 43000,
+      "selling": 2.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 83000,
+      "selling": 4.9,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 36000,
+      "selling": 3.95,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 72000,
+      "selling": 5.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 135154,
+      "selling": 1.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 80000,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 89000,
+      "selling": 14.5,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 23000,
+      "selling": 14.73,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 40000,
+      "selling": 4.75,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 15000,
+      "selling": 23.0,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 38000,
+      "selling": 12.5,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 197176,
+      "selling": 3.49,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 142000,
+      "selling": 2.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 78000,
+      "selling": 35.0,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 56000,
+      "selling": 5.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 47000,
+      "selling": 3.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 40000,
+      "selling": 4.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 62000,
+      "selling": 3.8,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 58242,
+      "selling": 11.25,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 75000,
+      "selling": 3.51,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 89000,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 72000,
+      "selling": 5.85,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 29000,
+      "selling": 20.75,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 8700,
+      "selling": 17.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 45000,
+      "selling": 7.05,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 50024,
+      "selling": 9.65,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 3000,
+      "selling": 1.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 1400,
+      "selling": 1.7,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 4000,
+      "selling": 1.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 1200,
+      "selling": 1.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 4100,
+      "selling": 1.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 21700,
+      "selling": 1.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 16500,
+      "selling": 1.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 15000,
+      "selling": 1.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 18000,
+      "selling": 1.2,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 11000,
+      "selling": 1.2,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 6000,
+      "selling": 1.2,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 8700,
+      "selling": 1.15,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 7000,
+      "selling": 1.15,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 35000,
+      "selling": 1.15,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 17000,
+      "selling": 1.15,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 17500,
+      "selling": 1.11,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 33000,
+      "selling": 1.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 14000,
+      "selling": 1.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 26000,
+      "selling": 1.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 5400,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 5700,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 6900,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 6000,
+      "selling": 1.05,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 46500,
+      "selling": 1.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 11500,
+      "selling": 0.95,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 40000,
+      "selling": 0.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 1300,
+      "selling": 0.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 7000,
+      "selling": 0.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 3000,
+      "selling": 0.8,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 5000,
+      "selling": 0.78,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 11000,
+      "selling": 0.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 18000,
+      "selling": 0.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 3500,
+      "selling": 0.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 500,
+      "selling": 0.72,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 11800,
+      "selling": 0.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 5000,
+      "selling": 0.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 23500,
+      "selling": 0.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 16000,
+      "selling": 0.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 15000,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 16600,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 32000,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 20000,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 29000,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 25000,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 25000,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 19000,
+      "selling": 0.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 15000,
+      "selling": 0.55,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 58000,
+      "selling": 0.55,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 45000,
+      "selling": 0.52,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 24000,
+      "selling": 0.51,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 6000,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 31000,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 13000,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 45000,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 8000,
+      "selling": 0.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 4300,
+      "selling": 0.48,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 15000,
+      "selling": 0.48,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 23000,
+      "selling": 0.48,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 8600,
+      "selling": 0.48,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 4000,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 24000,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 23000,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 14500,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 27000,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 14000,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 500,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 1000,
+      "selling": 0.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 42000,
+      "selling": 0.42,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 12000,
+      "selling": 0.42,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 14000,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 5500,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 6700,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 13700,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 1300,
+      "selling": 0.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 38600,
+      "selling": 0.38,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 75000,
+      "selling": 0.38,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 30000,
+      "selling": 0.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 24000,
+      "selling": 0.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 19000,
+      "selling": 0.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 213000,
+      "selling": 0.31,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 60000,
+      "selling": 0.3,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 50000,
+      "selling": 0.3,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 30000,
+      "selling": 0.3,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 21000,
+      "selling": 0.27,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 26000,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 1900,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 22000,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 32000,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 18000,
+      "selling": 0.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 55000,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 60000,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 25000,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 49000,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 24000,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 50000,
+      "selling": 0.2,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 35000,
+      "selling": 0.18,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 500000,
+      "selling": 0.17,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 33000,
+      "selling": 0.16,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 35000,
+      "selling": 0.15,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 53000,
+      "selling": 0.12,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 92233,
+      "selling": 0.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 58000,
+      "selling": 3.25,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 28200,
+      "selling": 4.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 53460,
+      "selling": 2.95,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 28282,
+      "selling": 2.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 3493,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 12479,
+      "selling": 5.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 34797,
+      "selling": 5.15,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 3435,
+      "selling": 7.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 21125,
+      "selling": 4.85,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 35775,
+      "selling": 3.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 43535,
+      "selling": 11.75,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 22671,
+      "selling": 11.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 31604,
+      "selling": 2.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 20114,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 36100,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 12500,
+      "selling": 2.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 15000,
+      "selling": 3.15,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 45078,
+      "selling": 6.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 36000,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 38488,
+      "selling": 3.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 32000,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 77632,
+      "selling": 6.0,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 61381,
+      "selling": 8.25,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 36198,
+      "selling": 5.11,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 22517,
+      "selling": 2.7,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 24678,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 57000,
+      "selling": 2.55,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 60000,
+      "selling": 4.95,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 52132,
+      "selling": 3.1,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 45000,
+      "selling": 6.15,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 15001,
+      "selling": 9.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 12900,
+      "selling": 11.45,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 53000,
+      "selling": 3.9,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 4492,
+      "selling": 5.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 15141,
+      "selling": 9.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 11849,
+      "selling": 3.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 68000,
+      "selling": 11.25,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 60241,
+      "selling": 4.8,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 23709,
+      "selling": 2.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 32322,
+      "selling": 5.35,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 35866,
+      "selling": 4.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 34000,
+      "selling": 4.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 7000,
+      "selling": 6.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 49000,
+      "selling": 5.95,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 71000,
+      "selling": 5.2,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 35000,
+      "selling": 3.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 36000,
+      "selling": 5.95,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 30000,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 17000,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 35934,
+      "selling": 12.9,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 56701,
+      "selling": 5.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 31427,
+      "selling": 5.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 48000,
+      "selling": 7.2,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 54242,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 53675,
+      "selling": 3.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 49562,
+      "selling": 10.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 40324,
+      "selling": 8.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 25000,
+      "selling": 8.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 36054,
+      "selling": 3.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 29223,
+      "selling": 9.15,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 5600,
+      "selling": 5.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 40023,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 16002,
+      "selling": 6.6,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 40026,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 21200,
+      "selling": 6.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 35000,
+      "selling": 3.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 19434,
+      "selling": 8.35,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 19000,
+      "selling": 4.8,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 18828,
+      "selling": 6.7,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 69341,
+      "selling": 4.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 69562,
+      "selling": 3.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 27600,
+      "selling": 7.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 61203,
+      "selling": 2.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 16500,
+      "selling": 5.3,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 30753,
+      "selling": 10.9,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 24800,
+      "selling": 8.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 21780,
+      "selling": 9.7,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 4000,
+      "selling": 6.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 40126,
+      "selling": 6.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 14465,
+      "selling": 5.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 50456,
+      "selling": 2.1,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 63000,
+      "selling": 8.25,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 9010,
+      "selling": 8.99,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 9800,
+      "selling": 3.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 15059,
+      "selling": 7.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 28569,
+      "selling": 5.65,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 44000,
+      "selling": 5.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 34000,
+      "selling": 8.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 10980,
+      "selling": 10.11,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 19000,
+      "selling": 4.5,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 31427,
+      "selling": 5.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 12000,
+      "selling": 6.4,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 38000,
+      "selling": 3.25,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 33019,
+      "selling": 3.75,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 60076,
+      "selling": 8.55,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 33988,
+      "selling": 9.5,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 60000,
+      "selling": 4.0,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 87934,
+      "selling": 3.35,
+      "fuel": "Petrol"
+    },
+    {
+      "kms": 9000,
+      "selling": 11.5,
+      "fuel": "Diesel"
+    },
+    {
+      "kms": 5464,
+      "selling": 5.3,
+      "fuel": "Petrol"
+    }
+  ],
+  "fuel": [
+    {
+      "label": "Petrol",
+      "count": 239.0,
+      "avg_price": 3.26,
+      "median_price": 2.65,
+      "avg_present": 5.58,
+      "avg_kms": 33528.94
+    },
+    {
+      "label": "Diesel",
+      "count": 58.0,
+      "avg_price": 10.1,
+      "median_price": 7.6,
+      "avg_present": 15.65,
+      "avg_kms": 50675.78
+    },
+    {
+      "label": "CNG",
+      "count": 2.0,
+      "avg_price": 3.1,
+      "median_price": 3.1,
+      "avg_present": 6.42,
+      "avg_kms": 42749.0
+    }
+  ],
+  "transmission": [
+    {
+      "label": "Manual",
+      "count": 260.0,
+      "avg_price": 3.92,
+      "median_price": 3.25,
+      "avg_present": 6.43,
+      "avg_kms": 34444.58
+    },
+    {
+      "label": "Automatic",
+      "count": 39.0,
+      "avg_price": 9.07,
+      "median_price": 5.75,
+      "avg_present": 14.92,
+      "avg_kms": 53397.92
+    }
+  ],
+  "selling_type": [
+    {
+      "label": "Dealer",
+      "count": 193.0,
+      "avg_price": 6.63,
+      "median_price": 5.25,
+      "avg_present": 10.78,
+      "avg_kms": 39833.04
+    },
+    {
+      "label": "Individual",
+      "count": 106.0,
+      "avg_price": 0.87,
+      "median_price": 0.52,
+      "avg_present": 1.64,
+      "avg_kms": 31606.92
+    }
+  ],
+  "owner": [
+    {
+      "label": "0",
+      "count": 288.0,
+      "avg_price": 4.69,
+      "median_price": 3.7,
+      "avg_present": 7.63,
+      "avg_kms": 36749.18
+    },
+    {
+      "label": "1",
+      "count": 10.0,
+      "avg_price": 1.97,
+      "median_price": 0.8,
+      "avg_present": 3.32,
+      "avg_kms": 31234.4
+    },
+    {
+      "label": "3",
+      "count": 1.0,
+      "avg_price": 2.5,
+      "median_price": 2.5,
+      "avg_present": 23.73,
+      "avg_kms": 142000.0
+    }
+  ],
+  "correlation": [
+    {
+      "feature": "Present_Price",
+      "value": 0.876
+    },
+    {
+      "feature": "Driven_kms",
+      "value": 0.029
+    },
+    {
+      "feature": "Car_Age",
+      "value": -0.234
+    },
+    {
+      "feature": "Owner",
+      "value": -0.088
+    }
+  ],
+  "top_cars": [
+    {
+      "car": "city",
+      "count": 26.0,
+      "avg_price": 7.42
+    },
+    {
+      "car": "corolla altis",
+      "count": 16.0,
+      "avg_price": 7.18
+    },
+    {
+      "car": "verna",
+      "count": 14.0,
+      "avg_price": 6.11
+    },
+    {
+      "car": "fortuner",
+      "count": 10.0,
+      "avg_price": 18.25
+    },
+    {
+      "car": "brio",
+      "count": 10.0,
+      "avg_price": 4.74
+    },
+    {
+      "car": "innova",
+      "count": 9.0,
+      "avg_price": 12.78
+    },
+    {
+      "car": "ciaz",
+      "count": 9.0,
+      "avg_price": 7.47
+    },
+    {
+      "car": "i20",
+      "count": 9.0,
+      "avg_price": 4.77
+    },
+    {
+      "car": "grand i10",
+      "count": 8.0,
+      "avg_price": 4.94
+    },
+    {
+      "car": "jazz",
+      "count": 7.0,
+      "avg_price": 5.83
+    }
+  ],
+  "targets": {
+    "mean": 4.59,
+    "median": 3.51,
+    "min": 0.1,
+    "max": 35.0
+  }
+}
